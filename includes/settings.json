@@ -1,0 +1,34 @@
+{
+  "website_name": "Rikso | AI-Powered Recruitment & Talent Cloud Platform in India",
+  "website_title": "Rikso | AI-Powered Recruitment & Talent Cloud Platform in India",
+  "website_keywords": "Rikso, recruitment platform India, AI-powered hiring, ATS, job marketplace India",
+  "website_description": "Rikso is a modern AI-powered Applicant Tracking System built for startups, SMBs and recruitment agencies to streamline hiring, manage vendors, and scale operations.",
+  "author": "Rikso",
+  "slogan": "Academy and job finder",
+  "banner_title": "Start learning from best Platform",
+  "banner_subtitle": "Study any topic, anytime. Explore thousands of courses for the lowest price ever!",
+  "facebook": "https://facebook.com",
+  "twitter": "https://twitter.com",
+  "linkedin": "",
+  "cookie_note": "This website uses cookies to personalize content and analyse traffic in order to offer you a better experience.",
+  "cookie_status": "active",
+  "cookie_policy": "<h2>Cookie policy</h2>",
+  "contact_email": "support@rikso.com",
+  "contact_phone": "+91 98765 43210",
+  "contact_address": "Sector 62, Noida, Uttar Pradesh, India",
+  "recaptcha_status": "inactive",
+  "recaptcha_site_key": "",
+  "recaptcha_secret_key": "",
+  "logo_url": "assets/img/logo.png",
+  "favicon_url": "assets/img/favicon3.ico",
+  "faqs": [
+    {
+      "q": "What is Rikso ATS?",
+      "a": "Rikso is a modern, AI-powered Applicant Tracking System built to streamline hiring pipelines."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Our pricing plans start at just $2 per user per month."
+    }
+  ]
+}
